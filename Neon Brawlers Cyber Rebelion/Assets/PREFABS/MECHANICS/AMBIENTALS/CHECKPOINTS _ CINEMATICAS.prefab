@@ -27,8 +27,8 @@ Transform:
   m_GameObject: {fileID: 200264490346422294}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -35.3, y: 11.44, z: -38.78}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -34.66, y: 12.02, z: -25.06}
+  m_LocalScale: {x: 0.28711483, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 9116549644152332351}
@@ -67,11 +67,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &567865631166317689
 GameObject:
   m_ObjectHideFlags: 0
@@ -83,6 +80,7 @@ GameObject:
   - component: {fileID: 1068766703305222923}
   - component: {fileID: 9123875842476533403}
   - component: {fileID: 2578912992599644530}
+  - component: {fileID: 6075637386466563742}
   m_Layer: 20
   m_Name: INICIO
   m_TagString: Checkpoint
@@ -139,11 +137,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
+--- !u!114 &6075637386466563742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567865631166317689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fdcb8d94e3eea84bad05dc27b60c2c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleCheckpointGroup
+  objetos:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  idManual: puertasnlu
+  mostrarLogs: 1
 --- !u!1 &1098327980567675733
 GameObject:
   m_ObjectHideFlags: 0
@@ -155,6 +168,7 @@ GameObject:
   - component: {fileID: 1203037697998327627}
   - component: {fileID: 7999136178441110567}
   - component: {fileID: 1811804072124507148}
+  - component: {fileID: 5128077641523207151}
   m_Layer: 20
   m_Name: 3D
   m_TagString: Checkpoint
@@ -170,13 +184,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1098327980567675733}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.70710707, z: -0, w: 0.70710653}
-  m_LocalPosition: {x: -51.233, y: 13.526, z: -80.78885}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0.8703478, z: -0, w: 0.49243763}
+  m_LocalPosition: {x: -51.88, y: 13.526, z: -79.63}
+  m_LocalScale: {x: 0.36675, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6054646358545509237}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -120.998, z: 0}
 --- !u!65 &7999136178441110567
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -211,11 +225,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
+--- !u!114 &5128077641523207151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1098327980567675733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8d4846f975e3fb4d8559ee932a73cd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DesactivarAlCruzar
+  objetosADesactivar:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  soloUnaVez: 1
 --- !u!1 &1355982591183333057
 GameObject:
   m_ObjectHideFlags: 0
@@ -243,7 +271,7 @@ Transform:
   m_GameObject: {fileID: 1355982591183333057}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -33.58, y: 17.86, z: 51.29}
+  m_LocalPosition: {x: -33.04, y: 17.86, z: 49.35}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -283,11 +311,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &1491712154034538360
 GameObject:
   m_ObjectHideFlags: 0
@@ -315,7 +340,7 @@ Transform:
   m_GameObject: {fileID: 1491712154034538360}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.0000004768371, z: -0, w: 1}
-  m_LocalPosition: {x: -29.5, y: 4.58, z: 214.7}
+  m_LocalPosition: {x: -31.76, y: 5.83, z: 214.7}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -340,8 +365,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 12.464566, y: 2.0449448, z: 0.91430116}
-  m_Center: {x: -2.0953488, y: 0.5224724, z: 0.34215057}
+  m_Size: {x: 19.246548, y: 1.7304597, z: 0.91430116}
+  m_Center: {x: -3.3909903, y: 0.15724254, z: 6.923639e-14}
 --- !u!114 &5506320863848885207
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -360,10 +385,10 @@ MonoBehaviour:
   fadeInDuration: 0.5
   timeBeforeButton: 3
   fadeOutDuration: 0.5
-  activateOnlyOnce: 0
+  activateOnlyOnce: 1
   disableCanvasObjectOnClose: 1
   pauseTimeWhileOpen: 1
-  closeKey: 113
+  closeKey: 32
 --- !u!1 &1653694582815571767
 GameObject:
   m_ObjectHideFlags: 0
@@ -505,11 +530,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &2622104921325073743
 GameObject:
   m_ObjectHideFlags: 0
@@ -537,7 +559,7 @@ Transform:
   m_GameObject: {fileID: 2622104921325073743}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.70710707, z: -0, w: 0.70710653}
-  m_LocalPosition: {x: -38.31, y: 15.177999, z: -93.06}
+  m_LocalPosition: {x: -45.004, y: 13.091, z: -93.06}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -577,11 +599,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &3004646929460059628
 GameObject:
   m_ObjectHideFlags: 0
@@ -649,11 +668,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &3346923613203233614
 GameObject:
   m_ObjectHideFlags: 0
@@ -721,11 +737,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &3699978013875616289
 GameObject:
   m_ObjectHideFlags: 0
@@ -753,7 +766,7 @@ Transform:
   m_GameObject: {fileID: 3699978013875616289}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.0000004768371, z: -0, w: 1}
-  m_LocalPosition: {x: -32.83, y: 12.2, z: 159.91}
+  m_LocalPosition: {x: -32.83, y: 12.2, z: 154.96}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -793,11 +806,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &3742803193027278217
 GameObject:
   m_ObjectHideFlags: 0
@@ -865,11 +875,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &4038461347861978697
 GameObject:
   m_ObjectHideFlags: 0
@@ -937,11 +944,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &4653501422923542083
 GameObject:
   m_ObjectHideFlags: 0
@@ -953,6 +957,7 @@ GameObject:
   - component: {fileID: 8853768063191742369}
   - component: {fileID: 1025307321220021217}
   - component: {fileID: 506384888430224865}
+  - component: {fileID: 2814835009522005789}
   m_Layer: 20
   m_Name: ULTIMA
   m_TagString: Checkpoint
@@ -1009,11 +1014,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
+--- !u!114 &2814835009522005789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4653501422923542083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8d4846f975e3fb4d8559ee932a73cd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DesactivarAlCruzar
+  objetosADesactivar:
+  - {fileID: 0}
+  soloUnaVez: 1
 --- !u!1 &4663052354903023093
 GameObject:
   m_ObjectHideFlags: 0
@@ -1041,7 +1058,7 @@ Transform:
   m_GameObject: {fileID: 4663052354903023093}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.70710677, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -63.35, y: 12.23, z: 41.646225}
+  m_LocalPosition: {x: -80.22, y: 12.23, z: 41.646225}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1081,11 +1098,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &5738178879339916758
 GameObject:
   m_ObjectHideFlags: 0
@@ -1113,7 +1127,7 @@ Transform:
   m_GameObject: {fileID: 5738178879339916758}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.0000004768371, z: -0, w: 1}
-  m_LocalPosition: {x: -33.17, y: 12.2, z: 117.46}
+  m_LocalPosition: {x: -33.17, y: 17.67, z: 104.99}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1153,83 +1167,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
---- !u!1 &5790643379295008945
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2042911042867047849}
-  - component: {fileID: 4234575921177626244}
-  - component: {fileID: 521180673018315556}
-  m_Layer: 20
-  m_Name: FINAL Xd
-  m_TagString: Checkpoint
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2042911042867047849
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5790643379295008945}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.0000004768371, z: -0, w: 1}
-  m_LocalPosition: {x: -32.830032, y: 12.2, z: 191.91}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 334689280420597304}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &4234575921177626244
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5790643379295008945}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 12.464566, y: 2.0449448, z: 0.91430116}
-  m_Center: {x: -2.0953488, y: 0.5224724, z: 0.34215057}
---- !u!114 &521180673018315556
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5790643379295008945}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1ac9c75234faea64188a0622b8b29c3c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
-  jugadorTag: Player
-  activarSoloUnaVez: 1
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &6296291846820012211
 GameObject:
   m_ObjectHideFlags: 0
@@ -1275,6 +1214,7 @@ GameObject:
   - component: {fileID: 1263825907284133916}
   - component: {fileID: 757058858097343684}
   - component: {fileID: 8586215321455304710}
+  - component: {fileID: 1794394247205997215}
   m_Layer: 20
   m_Name: DERECHA
   m_TagString: Checkpoint
@@ -1331,11 +1271,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
+--- !u!114 &1794394247205997215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6310983525134788920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8d4846f975e3fb4d8559ee932a73cd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DesactivarAlCruzar
+  objetosADesactivar:
+  - {fileID: 0}
+  - {fileID: 0}
+  soloUnaVez: 1
 --- !u!1 &6385739395807297252
 GameObject:
   m_ObjectHideFlags: 0
@@ -1372,7 +1325,6 @@ Transform:
   - {fileID: 1263825907284133916}
   - {fileID: 9098287364729921529}
   - {fileID: 5847449128437364049}
-  - {fileID: 2042911042867047849}
   - {fileID: 2550331101399673012}
   m_Father: {fileID: 3661841905339746772}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1443,11 +1395,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
 --- !u!1 &7750509015386495418
 GameObject:
   m_ObjectHideFlags: 0
@@ -1475,7 +1424,7 @@ Transform:
   m_GameObject: {fileID: 7750509015386495418}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -33.1, y: 17.86, z: 64.962}
+  m_LocalPosition: {x: -33.1, y: 17.86, z: 67.01}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1520,10 +1469,10 @@ MonoBehaviour:
   fadeInDuration: 0.5
   timeBeforeButton: 3
   fadeOutDuration: 0.5
-  activateOnlyOnce: 0
+  activateOnlyOnce: 1
   disableCanvasObjectOnClose: 1
   pauseTimeWhileOpen: 1
-  closeKey: 113
+  closeKey: 32
 --- !u!1 &8195523216408487157
 GameObject:
   m_ObjectHideFlags: 0
@@ -1551,7 +1500,7 @@ Transform:
   m_GameObject: {fileID: 8195523216408487157}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -35.3, y: 11.9, z: -56.24}
+  m_LocalPosition: {x: -35.3, y: 11.92, z: -61.89}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1596,10 +1545,10 @@ MonoBehaviour:
   fadeInDuration: 0.5
   timeBeforeButton: 3
   fadeOutDuration: 0.5
-  activateOnlyOnce: 0
+  activateOnlyOnce: 1
   disableCanvasObjectOnClose: 1
   pauseTimeWhileOpen: 1
-  closeKey: 113
+  closeKey: 32
 --- !u!1 &8375377483540320592
 GameObject:
   m_ObjectHideFlags: 0
@@ -1667,8 +1616,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointTrigger
   jugadorTag: Player
-  activarSoloUnaVez: 0
-  mostrarDebugInfo: 1
-  particulasActivacion: {fileID: 0}
-  audioActivacion: {fileID: 0}
-  puntoRespawn: {fileID: 0}
+  soloUnaVez: 1
+  mostrarDebug: 1
