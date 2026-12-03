@@ -13580,6 +13580,111 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1791421959}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1798750291
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1798750292}
+  - component: {fileID: 1798750295}
+  - component: {fileID: 1798750294}
+  - component: {fileID: 1798750293}
+  m_Layer: 0
+  m_Name: Vacio (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!4 &1798750292
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1798750291}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+  m_LocalPosition: {x: -908, y: 344.537, z: -4428}
+  m_LocalScale: {x: 105.9048, y: 66.514755, z: 105.904785}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6186502221514529773}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 90}
+--- !u!114 &1798750293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1798750291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a33753aa0b791374a8f593502f4ea524, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VacioGlitch
+  offsetYMin: 0.23
+  offsetYMax: 0.11
+  offsetSpeed: 2.16
+--- !u!23 &1798750294
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1798750291}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 94f31f0b1aa50af47b6f680e793af692, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1798750295
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1798750291}
+  m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1001 &1800454115
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17722,6 +17827,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_Name
       value: Suelo module (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -24068,6 +24177,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3052937401507612384}
   m_Mesh: {fileID: 3273520838883086822, guid: 7ad4943db414b0143b880de3fe511bd3, type: 3}
+--- !u!4 &615561789360012781
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5932774408408186873}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 1, w: 0}
+  m_LocalPosition: {x: -11.8764305, y: 5.1242914, z: 6.2431335}
+  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2525397711582082594}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180}
 --- !u!1 &620069169748016811
 GameObject:
   m_ObjectHideFlags: 0
@@ -29554,6 +29678,10 @@ PrefabInstance:
       value: Suelo module (9)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -32559,6 +32687,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_Name
       value: Suelo module (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -38888,6 +39020,14 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
+--- !u!33 &1599913761971817419
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5932774408408186873}
+  m_Mesh: {fileID: -7369275342607637648, guid: cdd90d7121359fe48a7242f6cee1b272, type: 3}
 --- !u!4 &1608955260302355371
 Transform:
   m_ObjectHideFlags: 0
@@ -39910,7 +40050,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1824777859964018863
 RectTransform:
   m_ObjectHideFlags: 0
@@ -46355,6 +46495,14 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2219525693682220687
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9173556062866277336}
+  m_Mesh: {fileID: -8228781567581644346, guid: cdd90d7121359fe48a7242f6cee1b272, type: 3}
 --- !u!1 &2219934401211769581
 GameObject:
   m_ObjectHideFlags: 0
@@ -52658,6 +52806,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4.7010956, y: 23.325508, z: 8.558437}
   m_Center: {x: 30.736, y: 20.535934, z: 59.87039}
+--- !u!4 &2525397711582082594
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2902521006639770776}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.1634173, y: 11.076435, z: 129.95837}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3905622171134218186}
+  - {fileID: 615561789360012781}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &2538117384525296672
 Transform:
   m_ObjectHideFlags: 0
@@ -53772,6 +53937,10 @@ PrefabInstance:
       value: Suelo module (7)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -54553,6 +54722,22 @@ Transform:
   - {fileID: 3024843740734614057}
   m_Father: {fileID: 1187033580498348440}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!1 &2902521006639770776
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2525397711582082594}
+  m_Layer: 0
+  m_Name: Suelos_Celdas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!33 &2908088086068458658
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -59869,6 +60054,10 @@ PrefabInstance:
       value: Suelo module (8)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -59996,6 +60185,21 @@ Transform:
   - {fileID: 2266257493687733026}
   m_Father: {fileID: 8276293454783863557}
   m_LocalEulerAnglesHint: {x: 0, y: -8.527168, z: 90}
+--- !u!4 &3905622171134218186
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9173556062866277336}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -11.8764305, y: 0, z: 6.2431273}
+  m_LocalScale: {x: 0.01, y: 0.01, z: 0.01}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2525397711582082594}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3911196264357684055
 GameObject:
   m_ObjectHideFlags: 0
@@ -60015,7 +60219,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &3916753831790820320
 GameObject:
   m_ObjectHideFlags: 0
@@ -61490,6 +61694,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_Name
       value: Suelo module
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -73282,6 +73490,54 @@ MonoBehaviour:
           m_StringArgument: Pruebas Enemigos_Sigilo
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!23 &5350505966991638958
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9173556062866277336}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: bb52a4ab4a333ed49ab4371552beb7da, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!4 &5352294291986602949
 Transform:
   m_ObjectHideFlags: 0
@@ -73437,6 +73693,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_Name
       value: Suelo module (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -74267,6 +74527,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1696616151}
+    - target: {fileID: 8463329524475339852, guid: ecad94b3766e82343b76c163d181afbe, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8463329524475339852, guid: ecad94b3766e82343b76c163d181afbe, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8618632330371736059, guid: ecad94b3766e82343b76c163d181afbe, type: 3}
       propertyPath: m_Name
       value: Cinematica_1
@@ -74748,6 +75016,14 @@ PrefabInstance:
     - target: {fileID: 3844232229764402266, guid: b1707b08929f11742981e222932ad8c9, type: 3}
       propertyPath: m_Name
       value: Cinematica_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6507357718685152927, guid: b1707b08929f11742981e222932ad8c9, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6507357718685152927, guid: b1707b08929f11742981e222932ad8c9, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -81094,6 +81370,24 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &5932774408408186873
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 615561789360012781}
+  - component: {fileID: 1599913761971817419}
+  - component: {fileID: 8359533471258047732}
+  m_Layer: 0
+  m_Name: Techo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1 &5959919768212404129
 GameObject:
   m_ObjectHideFlags: 0
@@ -82109,6 +82403,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: ---AREA UNO---CUARTOS
       objectReference: {fileID: 0}
+    - target: {fileID: 5697576244024372317, guid: 086b96b92f9069e419f04ebb8762ab7a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 967091fda0279d444b957f6f26c7b2b3, type: 2}
+    - target: {fileID: 6425272707435623019, guid: 086b96b92f9069e419f04ebb8762ab7a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 56edea5cfd39d12499e440c81093180f, type: 2}
     - target: {fileID: 7316147120344648941, guid: 086b96b92f9069e419f04ebb8762ab7a, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.6675
@@ -82151,9 +82453,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 8537381289537081852, guid: 086b96b92f9069e419f04ebb8762ab7a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1798750292}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 086b96b92f9069e419f04ebb8762ab7a, type: 3}
+--- !u!4 &6186502221514529773 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8537381289537081852, guid: 086b96b92f9069e419f04ebb8762ab7a, type: 3}
+  m_PrefabInstance: {fileID: 6186502221514529772}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &6189429486059545134
 GameObject:
   m_ObjectHideFlags: 0
@@ -84110,6 +84420,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cinematica_2
       objectReference: {fileID: 0}
+    - target: {fileID: 4137699383599188856, guid: 6e5bc239848448e48946a8339f725749, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4137699383599188856, guid: 6e5bc239848448e48946a8339f725749, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6770631480810126491, guid: 6e5bc239848448e48946a8339f725749, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -85728,6 +86046,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_Name
       value: Suelo module (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -94590,6 +94912,10 @@ PrefabInstance:
       value: Suelo module (5)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -97518,6 +97844,54 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.6549034, y: 0.13578033, z: 0.31357574}
   m_Center: {x: 36.107895, y: 43.67607, z: 66.54501}
+--- !u!23 &8359533471258047732
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5932774408408186873}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: bb52a4ab4a333ed49ab4371552beb7da, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!4 &8370241767820837374
 Transform:
   m_ObjectHideFlags: 0
@@ -97616,6 +97990,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_Name
       value: Suelo module (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -99795,6 +100173,10 @@ PrefabInstance:
       value: Suelo module (4)
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: c248ff68f1fcfaa42a8a653c41d005ff, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -101607,6 +101989,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pasillos Finales
       objectReference: {fileID: 0}
+    - target: {fileID: 1859267363764126450, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
     - target: {fileID: 2502514766260279223, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
       propertyPath: postFX
       value: 
@@ -101655,6 +102041,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4530836018791105843, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
+    - target: {fileID: 5873769874809203086, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
+    - target: {fileID: 6097269958791671045, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
+    - target: {fileID: 7288644572729350722, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
     - target: {fileID: 7301575967845995605, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
       propertyPath: postFX
       value: 
@@ -101663,8 +102065,24 @@ PrefabInstance:
       propertyPath: playerMovement
       value: 
       objectReference: {fileID: 8096072617651127717}
+    - target: {fileID: 7600075631571065337, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
+    - target: {fileID: 8014571363046015347, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
+    - target: {fileID: 9137405796982114306, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c7bc98eb9e27fa045a304a4c7fc405bb, type: 2}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7760341075639008639, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+    - {fileID: 6501979212107089409, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+    - {fileID: 6361342055794947217, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
+    - {fileID: 7703121903073226197, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 78accadd207b0f54fbab7eca8890c078, type: 3}
@@ -102412,6 +102830,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1450516224}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &9173556062866277336
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3905622171134218186}
+  - component: {fileID: 2219525693682220687}
+  - component: {fileID: 5350505966991638958}
+  m_Layer: 0
+  m_Name: Suelo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
 --- !u!1 &9174259478746646275
 GameObject:
   m_ObjectHideFlags: 0
@@ -102530,3 +102966,4 @@ SceneRoots:
   - {fileID: 330075902}
   - {fileID: 1028478911924969257}
   - {fileID: 8856388395061127939}
+  - {fileID: 2525397711582082594}

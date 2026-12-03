@@ -14,8 +14,8 @@ Material:
   m_ValidKeywords:
   - _ALPHAPREMULTIPLY_ON
   - _EMISSION
-  - _METALLICSPECGLOSSMAP
   - _NORMALMAP
+  - _SPECULAR_SETUP
   - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords: []
   m_LightmapFlags: 2
@@ -119,13 +119,13 @@ Material:
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 1
-    - _WorkflowMode: 1
+    - _WorkflowMode: 0
     - _XRMotionVectorsPass: 1
     - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 1, g: 1, b: 1, a: 0.85882354}
-    - _Color: {r: 1, g: 1, b: 1, a: 0.85882354}
-    - _EmissionColor: {r: 0.5174048, g: 0.5174048, b: 0.5174048, a: 1}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 0.6156863}
+    - _Color: {r: 1, g: 1, b: 1, a: 0.6156863}
+    - _EmissionColor: {r: 0.22899963, g: 0.49689418, b: 0.8037735, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
