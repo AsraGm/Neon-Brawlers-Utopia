@@ -2756,6 +2756,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8864516116323779998, guid: 4909f6de1733bb344abcdb4a8bfd0391, type: 3}
   m_PrefabInstance: {fileID: 380455198}
   m_PrefabAsset: {fileID: 0}
+--- !u!328 &308445183 stripped
+VideoPlayer:
+  m_CorrespondingSourceObject: {fileID: 4415418155897703718, guid: b1707b08929f11742981e222932ad8c9, type: 3}
+  m_PrefabInstance: {fileID: 5629932336650987381}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &319203008 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4271633927057252133, guid: bcff3069a69f8c448afdfde41bc542cf, type: 3}
@@ -31843,8 +31848,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 74e7eba9c8957c041afdfef8887714fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HudManager
-  hideButtonUI: {fileID: 0}
-  exitHideButtonUI: {fileID: 0}
 --- !u!114 &994652347345064658
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76004,14 +76007,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cinematica_3
       objectReference: {fileID: 0}
-    - target: {fileID: 6507357718685152927, guid: b1707b08929f11742981e222932ad8c9, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6507357718685152927, guid: b1707b08929f11742981e222932ad8c9, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -102390,6 +102385,10 @@ PrefabInstance:
       propertyPath: 'disableWhilePlaying.Array.data[0]'
       value: 
       objectReference: {fileID: 8096072617651127717}
+    - target: {fileID: 4741455811140378060, guid: d37c437612d0a784498328da3c2c793a, type: 3}
+      propertyPath: onRevealed.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 308445183}
     - target: {fileID: 5455378622058862455, guid: d37c437612d0a784498328da3c2c793a, type: 3}
       propertyPath: cinematicRoot
       value: 

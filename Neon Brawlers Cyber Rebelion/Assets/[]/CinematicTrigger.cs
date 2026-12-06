@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 
 [RequireComponent(typeof(BoxCollider))]
 public class CinematicTrigger : MonoBehaviour
@@ -26,6 +27,10 @@ public class CinematicTrigger : MonoBehaviour
 
     [Header("Gizmo (solo editor)")]
     [SerializeField] Color gizmoColor = new Color(0.2f, 0.8f, 1f, 0.35f);
+
+    [Header("Eventos")]
+    [SerializeField] UnityEvent onRevealed;   
+    [SerializeField] UnityEvent onClosed;    
 
     bool _used, _busy, _open;
     float _prevTimeScale = 1f;
@@ -76,7 +81,7 @@ public class CinematicTrigger : MonoBehaviour
 
         cinematicRoot.SetActive(true);
         yield return new WaitForSecondsRealtime(blackHoldDuration);
-
+        onRevealed?.Invoke();
         yield return fader.Fade(0f, fadeFromBlackDuration);
 
         _open = true;
@@ -98,6 +103,7 @@ public class CinematicTrigger : MonoBehaviour
         yield return fader.Fade(1f, fadeToBlackDuration);
 
         cinematicRoot.SetActive(false);
+        onClosed?.Invoke();
         if (pauseGame) Time.timeScale = _prevTimeScale;
         SetBehaviours(true);
         Cursor.lockState = _prevLock;
