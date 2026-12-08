@@ -141,7 +141,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 30
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3625714709647261812}
@@ -348,7 +348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2392698753855685032}
@@ -515,7 +515,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5626296780244311379}
@@ -709,14 +709,14 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 0
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.5370632, g: 0.5377358, b: 0.35257208, a: 1}
   m_Intensity: 5
   m_Range: 7
   m_SpotAngle: 78.37839
   m_InnerSpotAngle: 29.058838
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -934,7 +934,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4642067961571442273}
@@ -1134,7 +1134,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5999416744778253502}
@@ -1278,7 +1278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5600622482873351506}
@@ -1423,7 +1423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 279876720588244626}
@@ -1612,7 +1612,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 6483478107340477702}
@@ -1757,7 +1757,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5701783983232434768}
@@ -1946,7 +1946,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8081946208573007830}
@@ -2179,7 +2179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 9167854665173343188}
@@ -2413,7 +2413,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4114440746681409191}
@@ -2580,7 +2580,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 30
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 860809590919091113}
@@ -2780,7 +2780,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 9068563240676020536}
@@ -2969,7 +2969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 912646895738810836}
@@ -3113,7 +3113,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7681031666967981517}
@@ -3258,7 +3258,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 534153007886621344}
@@ -3425,7 +3425,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2880565879774549973}
@@ -3591,7 +3591,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7116049627505590456}
@@ -3825,7 +3825,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1633040664972399739}
@@ -3992,7 +3992,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8608143968046125959}
@@ -4159,7 +4159,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8340724536389837364}
@@ -4326,7 +4326,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 252181574783632336}
@@ -4606,7 +4606,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2762080389051257705}
@@ -4773,7 +4773,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 6895550880667413052}
@@ -4979,7 +4979,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4624533372262462533}
@@ -5146,7 +5146,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7742483591036853891}
@@ -5361,7 +5361,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8221584901559528294}
@@ -5545,7 +5545,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1460525165898875109}
@@ -5712,7 +5712,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5406820756717058980}
@@ -5879,7 +5879,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2557522758699673473}
@@ -6046,7 +6046,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3473551907659641668}
@@ -6122,7 +6122,7 @@ Light:
   m_InnerSpotAngle: 29.058838
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -6566,7 +6566,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4558109684619960431}
@@ -6710,7 +6710,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2393289817122380246}
@@ -6854,7 +6854,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3623222486430278894}
@@ -6999,7 +6999,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5030601114705666118}
@@ -7201,7 +7201,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4036327175106758852}
@@ -7367,7 +7367,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 514515498534797350}
@@ -7512,7 +7512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 9190298191559748530}
@@ -7768,7 +7768,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5733861745010688809}
@@ -7935,7 +7935,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 200
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 970758314170182374}
@@ -8102,7 +8102,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 6305257879322333787}
@@ -8269,7 +8269,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2246495477833008331}
@@ -8524,7 +8524,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4365049290054952181}
@@ -8669,7 +8669,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 6570292968715845523}
@@ -8858,7 +8858,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7075837366017459795}
@@ -9206,7 +9206,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8150438621922983956}
@@ -9351,7 +9351,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1754927412149245294}
@@ -9540,7 +9540,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5928694228994559004}
@@ -9685,7 +9685,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5368651648416452744}
@@ -9852,7 +9852,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 30
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7552996229393109290}
@@ -10018,7 +10018,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2788206644188823014}
@@ -10202,7 +10202,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1028884962554855530}
@@ -10369,7 +10369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7928114959418739096}
@@ -10536,7 +10536,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 6260591216996827427}
@@ -10703,7 +10703,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 2196823429223222099}
@@ -10870,7 +10870,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 776411430711698975}
@@ -11037,7 +11037,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 200
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4639639085054411995}
@@ -11204,7 +11204,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5497277416580490660}
@@ -11407,7 +11407,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8766270927528312652}
@@ -11552,7 +11552,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 6604286125292948945}
@@ -11693,13 +11693,13 @@ Light:
   serializedVersion: 11
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 5
-  m_Range: 7
-  m_SpotAngle: 78.37839
-  m_InnerSpotAngle: 29.058838
+  m_Intensity: 7.85
+  m_Range: 17.13
+  m_SpotAngle: 136.76404
+  m_InnerSpotAngle: 87.44449
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -11916,7 +11916,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5928615158456445368}
@@ -12061,7 +12061,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 200
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8878779776896398406}
@@ -12228,7 +12228,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 200
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 694203972270043462}
@@ -12423,13 +12423,13 @@ Light:
   serializedVersion: 11
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 5
-  m_Range: 7
-  m_SpotAngle: 78.37839
-  m_InnerSpotAngle: 29.058838
+  m_Intensity: 7.85
+  m_Range: 17.13
+  m_SpotAngle: 136.76404
+  m_InnerSpotAngle: 87.44449
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -12647,7 +12647,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7059173782058710988}
@@ -12871,7 +12871,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1754386043559592008}
@@ -13052,7 +13052,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3271166166991588630}
@@ -13368,7 +13368,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 200
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1509428819532121193}
@@ -13534,7 +13534,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1690738875064805206}
@@ -13679,7 +13679,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3472790875827472066}
@@ -13845,7 +13845,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8457225970802919369}
@@ -13990,7 +13990,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 587332784789647863}
@@ -14060,13 +14060,13 @@ Light:
   serializedVersion: 11
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 5
-  m_Range: 7
-  m_SpotAngle: 78.37839
-  m_InnerSpotAngle: 29.058838
+  m_Intensity: 7.85
+  m_Range: 17.13
+  m_SpotAngle: 136.76404
+  m_InnerSpotAngle: 87.44449
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -14284,7 +14284,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7954374416858934520}
@@ -14443,13 +14443,13 @@ Light:
   serializedVersion: 11
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 5
-  m_Range: 7
-  m_SpotAngle: 78.37839
-  m_InnerSpotAngle: 29.058838
+  m_Intensity: 7.85
+  m_Range: 17.13
+  m_SpotAngle: 136.76404
+  m_InnerSpotAngle: 87.44449
   m_CookieSize: 10
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -14667,7 +14667,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1743815403067033360}
@@ -15001,7 +15001,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7894167859073762271}
@@ -15201,7 +15201,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4437397444053610576}
@@ -15368,7 +15368,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4849047130728605867}
@@ -15702,7 +15702,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3047014496367742221}
@@ -15869,7 +15869,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1311459057421469892}
@@ -16071,7 +16071,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 100
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4051497610974537242}
@@ -16238,7 +16238,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7048084433188526713}
@@ -16405,7 +16405,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 5635533650445677565}
@@ -16572,7 +16572,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 500
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8445360104291168954}
@@ -16738,7 +16738,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 3986379654146017843}
@@ -17085,7 +17085,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7122908484632808017}
@@ -17251,7 +17251,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 4655784452434841320}
@@ -17396,7 +17396,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 200
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 7171605014511628154}
@@ -17674,7 +17674,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 50
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8384102981539001958}
@@ -17862,7 +17862,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 70
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 270209792788609107}
@@ -18062,7 +18062,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 80
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 8021856049875486217}
@@ -18229,7 +18229,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b17cda105f7554883159be7c187290, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CullableLight
-  maxDistance: 15
+  maxDistance: 30
   fadeDuration: 0.4
   scriptsToPause:
   - {fileID: 1308612432635500672}
